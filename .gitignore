@@ -1,0 +1,8 @@
+# Ignora TUDO por padrão...
+*
+
+# ...exceto os arquivos essenciais do projeto:
+!.gitignore
+!README.md
+!k_means.py
+
